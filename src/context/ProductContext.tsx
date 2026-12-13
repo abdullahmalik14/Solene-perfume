@@ -20,7 +20,7 @@ export function ProductProvider({ children }: { children: ReactNode }) {
     r.setProperty("--tint", product.tint);
   }, [product]);
   useEffect(() => {
-    document.body.style.overflow = menuOpen ? "hidden" : "";
+    document.body.classList.toggle("lock-menu", menuOpen);
   }, [menuOpen]);
   const value = useMemo(() => ({ index: state.index, dir: state.dir, product, setIndex, next, prev, menuOpen, setMenuOpen }), [state, product, setIndex, next, prev, menuOpen]);
   return <ProductContext.Provider value={value}>{children}</ProductContext.Provider>;

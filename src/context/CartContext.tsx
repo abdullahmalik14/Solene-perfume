@@ -40,7 +40,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const openCheckout = useCallback(() => { setCartOpen(false); setCheckoutOpen(true); }, []);
 
   useEffect(() => {
-    document.documentElement.style.overflow = cartOpen || checkoutOpen ? "hidden" : "";
+    document.body.classList.toggle("lock-cart", cartOpen || checkoutOpen);
   }, [cartOpen, checkoutOpen]);
 
   const subtotal = useMemo(() => items.reduce((s, i) => s + i.unitPrice * i.qty, 0), [items]);

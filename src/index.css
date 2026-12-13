@@ -18,6 +18,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 #root { overflow-x: clip; }
+body.lock-cart, body.lock-menu { overflow: hidden; }
 ::selection { background: var(--dark); color: #f4efe8; }
 
 .c-dark { color: var(--dark); }
