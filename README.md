@@ -1,4 +1,4 @@
-# SOLÈNE — Maison de Parfum
+# SOLENE — Maison de Parfum
 
 Animated, fully responsive perfume landing page.
 

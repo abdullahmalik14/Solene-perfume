@@ -25,7 +25,7 @@ export default function Loader({ onReveal, onDone }: { onReveal: () => void; onD
     >
       <motion.div animate={phase === "count" ? { opacity: 1 } : { opacity: 0, scale: 0.96 }} transition={{ duration: 0.6 }} className="absolute inset-0 flex flex-col items-center justify-center">
         <img src="/img/bottle-saffron-ember.webp" alt="" className="h-14 w-auto md:h-16" />
-        <p className="mt-3 font-serif text-5xl font-medium tracking-tight text-oxblood md:text-6xl">SOLÈNE</p>
+        <p className="mt-3 font-serif text-5xl font-medium tracking-tight text-oxblood md:text-6xl">SOLENE</p>
         <p className="mt-1 font-serif text-sm italic text-oxblood/70">Maison de Parfum</p>
       </motion.div>
       <p className="absolute bottom-5 left-5 font-sans text-[9px] font-semibold uppercase leading-relaxed tracking-[.22em] text-ink/50 md:left-8">Extraits de parfum<br />Grasse — 2026</p>

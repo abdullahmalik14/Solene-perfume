@@ -14,7 +14,7 @@ export default function Navbar({ ready }: { ready: boolean }) {
       </div>
       <a href="#top" className={"absolute left-1/2 flex -translate-x-1/2 flex-col items-center leading-none " + (light ? "text-cream" : "text-ink")}>
         <svg width="14" height="16" viewBox="0 0 14 16" className="mb-1"><rect x="4" y="0" width="6" height="4" rx="1" fill="currentColor" /><rect x="1" y="5" width="12" height="11" rx="2" fill="none" stroke="currentColor" strokeWidth="1.3" /></svg>
-        <span className="font-serif text-[17px] font-medium tracking-[.12em] md:text-[19px]">SOLÈNE</span>
+        <span className="font-serif text-[17px] font-medium tracking-[.12em] md:text-[19px]">SOLENE</span>
         <span className="mt-0.5 font-serif text-[9px] italic opacity-70">Parfums</span>
       </a>
       <div className="flex items-center gap-2">

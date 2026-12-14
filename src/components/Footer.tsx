@@ -43,11 +43,11 @@ export default function Footer() {
         </div>
       </div>
       <div className="relative mt-10 overflow-hidden pt-[4vw]">
-        <motion.p style={{ y: bigY }} className="select-none text-center font-display text-[30vw] leading-[.85] text-[#E9C98B] md:text-[24vw]">SOLÈNE</motion.p>
+        <motion.p style={{ y: bigY }} className="select-none text-center font-display text-[30vw] leading-[.85] text-[#E9C98B] md:text-[24vw]">SOLENE</motion.p>
         <p className="-mt-2 pb-4 text-center font-serif text-xl italic text-[#E9C98B]/80 md:-mt-4 md:text-3xl">Maison de Parfum</p>
       </div>
       <div className="flex flex-col items-center justify-between gap-1 border-t border-cream/15 px-5 py-4 font-sans text-[10px] text-cream/45 md:flex-row md:px-10">
-        <span>© 2026 SOLÈNE Parfums. All rights reserved.</span><span>Site by SoftDrake Technologies</span>
+        <span>© 2026 SOLENE Parfums. All rights reserved.</span><span>Site by SoftDrake Technologies</span>
       </div>
     </footer>
   );
